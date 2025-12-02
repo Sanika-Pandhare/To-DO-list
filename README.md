@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React-Todo-App
 Todo list app project using react hooks
 Here is the screenshot of the project.
@@ -12,3 +13,7 @@ Here is the screenshot of the project.
  </ol>
  <h1> Video tutorial for the same in Hindi</h1>
  <a href="https://youtu.be/RxPF47orKzo"> Video Tutorial</a>
+=======
+# To-DO-list
+This create using React
+>>>>>>> 8356ea943e4a55db36425ea45e8a8b14bcffd9b9
